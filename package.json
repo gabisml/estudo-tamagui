@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@tamagui/core": "^2.0.0-rc.42",
+    "react-native": "^0.85.3",
+    "tamagui": "^2.0.0-rc.42"
+  }
+}
